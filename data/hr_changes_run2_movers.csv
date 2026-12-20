@@ -1,0 +1,3 @@
+TicketID,Action,EmployeeID,FirstName,LastName,JobTitle,Department,ManagerSam,EffectiveDate,RequestedAt
+NMG-0110,Transfer,E1001,Maya,Patel,Operations Coordinator,Operations,,2026-12-13,2026-12-13 09:00
+NMG-0111,Transfer,E1002,Daniel,Okafor,Finance Manager,Finance,,2026-12-13,2026-12-13 09:05

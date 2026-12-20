@@ -1,0 +1,6 @@
+TicketID,Action,EmployeeID,FirstName,LastName,JobTitle,Department,ManagerSam,EffectiveDate,RequestedAt
+NMG-0101,Hire,E1001,Maya,Patel,HR Payroll Specialist,HR,,2026-12-01,2026-11-28 09:00
+NMG-0102,Hire,E1002,Daniel,Okafor,Accountant,Finance,,2026-12-01,2026-11-28 09:05
+NMG-0103,Hire,E1003,Sofia,Tremblay,IT Support Analyst,IT,,2026-12-01,2026-11-28 09:10
+NMG-0104,Hire,E1004,Liam,Chen,Operations Coordinator,Operations,,2026-12-01,2026-11-28 09:15
+NMG-0105,Hire,E1005,Ethan,Brooks,Payroll Wizard,HR,,2026-12-01,2026-11-28 09:20

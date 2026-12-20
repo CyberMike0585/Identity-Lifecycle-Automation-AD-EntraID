@@ -1,0 +1,2 @@
+TicketID,Action,EmployeeID,FirstName,LastName,JobTitle,Department,ManagerSam,EffectiveDate,RequestedAt
+NMG-0130,Reconcile,E1004,Liam,Chen,Operations Coordinator,Operations,,2026-11-29,2026-11-29 15:00

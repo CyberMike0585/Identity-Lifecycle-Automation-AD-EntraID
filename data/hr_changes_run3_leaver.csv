@@ -1,0 +1,2 @@
+TicketID,Action,EmployeeID,FirstName,LastName,JobTitle,Department,ManagerSam,EffectiveDate,RequestedAt
+NMG-0120,Terminate,E1002,Daniel,Okafor,Finance Manager,Finance,,2026-12-13,2026-12-13 16:44

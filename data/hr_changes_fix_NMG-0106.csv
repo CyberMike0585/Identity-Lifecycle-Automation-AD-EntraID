@@ -1,0 +1,5 @@
+TicketID,Action,EmployeeID,FirstName,LastName,JobTitle,Department,ManagerSam,EffectiveDate,RequestedAt
+NMG-0106,Reconcile,E1001,Maya,Patel,HR Payroll Specialist,HR,,2026-12-06,2026-12-06 15:30
+NMG-0106,Reconcile,E1002,Daniel,Okafor,Accountant,Finance,,2026-12-06,2026-12-06 15:30
+NMG-0106,Reconcile,E1003,Sofia,Tremblay,IT Support Analyst,IT,,2026-12-06,2026-12-06 15:30
+NMG-0106,Reconcile,E1004,Liam,Chen,Operations Coordinator,Operations,,2026-12-06,2026-12-06 15:30

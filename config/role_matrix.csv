@@ -1,0 +1,9 @@
+JobTitle,Department,Groups
+HR Coordinator,HR,HR-Users
+HR Payroll Specialist,HR,HR-Users;APP-PayrollPortal
+HR Manager,HR,HR-Users;APP-PayrollPortal
+Accountant,Finance,Finance-Users;APP-FinanceERP
+Finance Manager,Finance,Finance-Users;APP-FinanceERP;APP-PayrollPortal
+IT Support Analyst,IT,IT-Users;APP-ITSM
+Operations Coordinator,Operations,Operations-Users
+Operations Manager,Operations,Operations-Users;APP-FinanceERP
