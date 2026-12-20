@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36622708/README.md)
 # Identity Lifecycle Automation (AD + Entra ID)
 
 Phase 2 of my Northstar Medical Group lab. In [Phase 1](https://github.com/CyberMike0585/Basic-Employee-Onboarding-AD-RBAC-) I rebuilt the Active Directory structure (OUs, security groups, RBAC). In this one I automated the part that comes after that: giving people access when they're hired, changing it when they switch jobs, and taking it all away when they leave, both on-prem and in the cloud.
