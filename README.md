@@ -4,9 +4,9 @@ Phase 2 of my Northstar Medical Group lab. In [Phase 1](https://github.com/Cyber
 
 ## Video Walkthrough
 
-Coming soon.
+[![Watch the walkthrough on YouTube](https://img.youtube.com/vi/iZoUZH73qS0/hqdefault.jpg)](https://youtu.be/iZoUZH73qS0)
 
----
+About 15 minutes: new hires, a transfer, a termination, single sign-on with MFA, and the compliance report, all running live. Sensitive info is blacked out on purpose.
 
 ## Problem Statement
 
